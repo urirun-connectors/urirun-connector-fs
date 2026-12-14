@@ -1,0 +1,86 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:fdab7bb325ce0e1b7c39fe24ee89e0a73232309e6b418b47584c896514daa79b",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/archive/command/unpack-b64",
+      "scheme": "fs",
+      "source_id": "FS_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_fs/connector.manifest.json",
+      "uri": "fs://host/archive/command/unpack-b64"
+    },
+    {
+      "content_sha256": "sha256:fdab7bb325ce0e1b7c39fe24ee89e0a73232309e6b418b47584c896514daa79b",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/duplicates/command/move",
+      "scheme": "fs",
+      "source_id": "FS_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_fs/connector.manifest.json",
+      "uri": "fs://host/duplicates/command/move"
+    },
+    {
+      "content_sha256": "sha256:fdab7bb325ce0e1b7c39fe24ee89e0a73232309e6b418b47584c896514daa79b",
+      "effects": [
+        "read"
+      ],
+      "id": "fs://host/duplicates/query/find",
+      "scheme": "fs",
+      "source_id": "FS_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_fs/connector.manifest.json",
+      "uri": "fs://host/duplicates/query/find"
+    },
+    {
+      "content_sha256": "sha256:fdab7bb325ce0e1b7c39fe24ee89e0a73232309e6b418b47584c896514daa79b",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/file/command/delete",
+      "scheme": "fs",
+      "source_id": "FS_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_fs/connector.manifest.json",
+      "uri": "fs://host/file/command/delete"
+    },
+    {
+      "content_sha256": "sha256:fdab7bb325ce0e1b7c39fe24ee89e0a73232309e6b418b47584c896514daa79b",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/file/command/write-b64",
+      "scheme": "fs",
+      "source_id": "FS_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_fs/connector.manifest.json",
+      "uri": "fs://host/file/command/write-b64"
+    },
+    {
+      "content_sha256": "sha256:fdab7bb325ce0e1b7c39fe24ee89e0a73232309e6b418b47584c896514daa79b",
+      "effects": [
+        "read"
+      ],
+      "id": "fs://host/file/query/read-b64",
+      "scheme": "fs",
+      "source_id": "FS_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_fs/connector.manifest.json",
+      "uri": "fs://host/file/query/read-b64"
+    }
+  ],
+  "entry_count": 6,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "FS_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_fs/connector.registry.policy",
+  "spec_sha256": "sha256:2df340faca574f51d37134cbbe0335d6a7a5d75c40894bf6c7b4948ab6ff59fd",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

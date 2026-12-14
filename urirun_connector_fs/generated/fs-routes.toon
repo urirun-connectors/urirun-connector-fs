@@ -1,0 +1,8 @@
+# wellmanifest.registry/toon@1 projection=FS_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[6]{id,uri,source_kind,effects}:
+  fs://host/archive/command/unpack-b64,fs://host/archive/command/unpack-b64,connector,write
+  fs://host/duplicates/command/move,fs://host/duplicates/command/move,connector,write
+  fs://host/duplicates/query/find,fs://host/duplicates/query/find,connector,read
+  fs://host/file/command/delete,fs://host/file/command/delete,connector,write
+  fs://host/file/command/write-b64,fs://host/file/command/write-b64,connector,write
+  fs://host/file/query/read-b64,fs://host/file/query/read-b64,connector,read

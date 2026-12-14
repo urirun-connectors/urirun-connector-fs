@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:3ff5a9e74a3185f99c6c776a02edba0caa34e5383c49d71284b0d0d53c38d363",
+  "entryCount": 6,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:2f0acc4a3ca48a73b03050579681ba42c289c6d89c2fa3be781212157437a78f",
+      "format": "toon@1",
+      "path": "urirun_connector_fs/generated/fs-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "FS_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:eb040dcb28a6a4cd900e1cd478c29b2b9c0c3025ef7617d2522ea003b06b4d5f",
+  "source": "urirun_connector_fs/connector.registry.policy",
+  "specSha256": "sha256:2df340faca574f51d37134cbbe0335d6a7a5d75c40894bf6c7b4948ab6ff59fd",
+  "target": "urirun_connector_fs/generated/fs-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
